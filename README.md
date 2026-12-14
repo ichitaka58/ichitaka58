@@ -61,7 +61,7 @@ Below are the languages, libraries, and tools I have learned.
 
 ### 🔥Streak
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=ichitaka58&theme=shadow-brown)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=ichitaka58&theme=shadow-brown&timezone=Asia/Tokyo)](https://git.io/streak-stats)
 
 ### 💻Languages
 
