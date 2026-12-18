@@ -44,11 +44,11 @@ Below are the languages, libraries, and tools I have learned.
   ![My Skills](https://skillicons.dev/icons?i=typescript,react,nextjs,php,laravel,tailwind,js,github)
 - アプリで使用経験あり Used in application projects :
 
-  `Python`, `Hono`, `GitHub Actions`, `Docker`, `Cloudflare`, `Firebase`
+  `Python`, `Hono`, `WordPress`, `GitHub Actions`, `Docker`, `Cloudflare`, `Firebase`
   
   ![My Skills](https://skillicons.dev/icons?i=python)
   ![My Skills](https://skills.syvixor.com/api/icons?i=hono)
-  ![My Skills](https://skillicons.dev/icons?i=githubactions,docker,cloudflare,firebase)
+  ![My Skills](https://skillicons.dev/icons?i=wordpress,githubactions,docker,cloudflare,firebase)
 - `AWS`: エクスパンション講座2回受講し、ハンズオンでEC2へのデプロイを経験
   
   Completed two advanced-level courses, including hands-on experience with deploying to EC2.
